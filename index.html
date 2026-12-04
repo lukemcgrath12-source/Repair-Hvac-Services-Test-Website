@@ -1382,6 +1382,54 @@
     .hero-actions {
       justify-content: center;
     }
+
+    /* ── Refresh Dec 2026 ── */
+    .hero.hero--split{height:auto;min-height:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;justify-content:stretch;padding:180px 48px 96px;background:#1E1B4B;text-align:left;}
+    .hero--split .hero-bg{background:radial-gradient(ellipse 70% 60% at 15% 80%,rgba(13,122,122,.35) 0%,transparent 70%),#1E1B4B;}
+    .hero--split .hero-bg::after{display:none;}
+    .hero--split .hero-content{max-width:640px;text-align:left;}
+    .hero-place{font-size:15px;color:#9fd8d8;margin-bottom:18px;}
+    .hero--split .hero-heading{font-size:clamp(40px,5.2vw,72px);line-height:1.02;color:#fff;margin-bottom:22px;}
+    .hero--split .hero-sub{margin:0 0 34px;max-width:520px;font-size:17px;font-weight:400;color:rgba(255,255,255,.86);}
+    .hero--split .hero-actions{justify-content:flex-start;flex-wrap:wrap;gap:14px;}
+    .hero-call{display:inline-flex;align-items:center;gap:10px;font-size:14px;letter-spacing:.04em;text-transform:none;padding:17px 26px;}
+    .hero--split .btn-ghost.hero-quote{display:inline-flex;align-items:center;padding:16px 24px;border:1.5px solid rgba(255,255,255,.45);color:#fff;font-size:14px;letter-spacing:.04em;text-transform:none;}
+    .hero--split .btn-ghost.hero-quote:hover{border-color:#fff;background:rgba(255,255,255,.08);color:#fff;}
+    .hero-call:focus-visible,.hero-quote:focus-visible,.mcall a:focus-visible{outline:2px solid #9fd8d8;outline-offset:3px;}
+    .hero-trust{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.16);}
+    .hero-trust li{position:relative;padding-left:26px;font-size:14px;line-height:1.45;color:rgba(255,255,255,.9);}
+    .hero-trust li::before{content:'';position:absolute;left:0;top:4px;width:14px;height:8px;border-left:2px solid #5bbaba;border-bottom:2px solid #5bbaba;transform:rotate(-45deg);}
+    .hero-photo{position:relative;z-index:2;margin:0;border-radius:6px;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.7);aspect-ratio:4/3.4;}
+    .hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%;}
+    .hero-photo figcaption{position:absolute;left:16px;bottom:16px;background:#fff;color:#1E1B4B;font-size:13px;font-weight:500;padding:8px 14px;border-radius:3px;}
+    @media (max-width:1024px){
+      .hero.hero--split{grid-template-columns:1fr;padding:120px 24px 64px;gap:36px;text-align:left;}
+      .hero--split .hero-content{max-width:none;}
+    }
+    @media (max-width:768px){
+      .hero.hero--split{padding:104px 20px 48px;min-height:0;}
+      .hero--split .hero-heading{font-size:clamp(34px,9vw,46px);}
+      .hero--split .hero-actions{flex-direction:column;align-items:stretch;}
+      .hero-call,.hero--split .btn-ghost.hero-quote{justify-content:center;}
+      .hero-trust{grid-template-columns:1fr;}
+      body{padding-bottom:72px;}
+    }
+    /* readable text */
+    .service-desc,.process-desc,.cta-sub{color:rgba(30,27,75,.78);}
+    .checklist li,.testimonial-quote{color:rgba(30,27,75,.85);}
+    .stat-label,.testimonial-author,.contact-info-label{color:rgba(30,27,75,.62);}
+    .nav-links a{color:rgba(30,27,75,.72);}
+    /* footer logo on navy */
+    .footer-brand img{filter:brightness(0) invert(1);height:40px;width:auto;opacity:1;margin-bottom:20px;}
+    /* mobile call bar */
+    .mcall{display:none;}
+    @media (max-width:768px){
+      .mcall{position:fixed;left:0;right:0;bottom:0;z-index:900;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 20px rgba(30,27,75,.14);}
+      .mcall a{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:4px;font-size:15px;font-weight:600;text-decoration:none;}
+      .mcall .mcall-call{background:#0D7A7A;color:#fff;}
+      .mcall .mcall-quote{border:1.5px solid #1E1B4B;color:#1E1B4B;}
+      .mcall a:active{transform:scale(.97);}
+    }
   </style>
 <script type="application/ld+json">
 {
@@ -1537,20 +1585,27 @@
   </div>
 
   <!-- ══════════════════════ HERO ══════════════════════ -->
-  <div class="hero">
-    <div class="hero-bg">
-      <div class="aurora-layer"></div>
-    </div>
+  <div class="hero hero--split">
+    <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-content hero-inner">
-      <p class="hero-eyebrow">A/C Installation, Repairs &amp; Maintenance — Greater Sydney</p>
-      <h1 class="hero-heading">
-        Reliable HVAC Services
-      </h1>
+      <p class="hero-place">A/C installation, repairs and servicing across Greater Sydney</p>
+      <h1 class="hero-heading">Air conditioning, installed and fixed properly.</h1>
+      <p class="hero-sub">You deal with Zac and Jack, the two owners who do the work. Honest advice, clear quotes, and after hours or weekend visits when you need them.</p>
       <div class="hero-actions">
-        <a href="#contact" class="btn-primary">GET HONEST ADVICE</a>
-        <a href="tel:+61466825476" class="btn-ghost">Call or Text Us</a>
+        <a href="tel:+61466825476" class="btn-primary hero-call"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call Zac 0466 825 476</a>
+        <a href="#contact" class="btn-ghost hero-quote">Get a free quote</a>
       </div>
+      <ul class="hero-trust">
+        <li>Mitsubishi Electric and Daikin installers</li>
+        <li>Licence 492196C</li>
+        <li>Refrigerant authorisation AU068831</li>
+        <li>After hours and weekends</li>
+      </ul>
     </div>
+    <figure class="hero-photo">
+      <img src="img/zac-and-jack.webp" alt="Zac Kennedy and Jack Shuetrim, owners of REPAIR HVAC SERVICES" width="800" height="600" fetchpriority="high">
+      <figcaption>Zac and Jack, owners</figcaption>
+    </figure>
   </div>
 
 
@@ -1569,8 +1624,8 @@
           <path d="M12 8v24M28 8v24M4 18h32"/>
         </svg>
         <div class="service-title">A/C Installation</div>
-        <p class="service-desc">We install premium Mitsubishi Electric and Daikin systems for homes and businesses — sized correctly, installed cleanly, and backed by manufacturer warranty.</p>
-        <a href="#contact" class="service-link">Learn More →</a>
+        <p class="service-desc">We install premium Mitsubishi Electric and Daikin systems for homes and businesses, sized correctly, installed cleanly, and backed by manufacturer warranty.</p>
+        <a href="/ac-installation-sydney" class="service-link">See A/C installation →</a>
       </div>
 
       <div class="service-card">
@@ -1579,8 +1634,8 @@
           <path d="M20 12v8l5 3"/>
         </svg>
         <div class="service-title">Repairs &amp; Diagnostics</div>
-        <p class="service-desc">We repair all brands — not just the ones we install. We'll explain exactly what's wrong and give you clear options before any work begins.</p>
-        <a href="#contact" class="service-link">Learn More →</a>
+        <p class="service-desc">We repair all brands, not just the ones we install. We'll explain exactly what's wrong and give you clear options before any work begins.</p>
+        <a href="#contact" data-service="A/C Repair / Diagnostics" class="service-link">Book a repair →</a>
       </div>
 
       <div class="service-card">
@@ -1590,7 +1645,7 @@
         </svg>
         <div class="service-title">Servicing &amp; Maintenance</div>
         <p class="service-desc">Regular general servicing ensures efficient operation and prolongs your system's lifespan. We service all brands and report honestly on what we find.</p>
-        <a href="#contact" class="service-link">Learn More →</a>
+        <a href="#contact" data-service="Maintenance &amp; Servicing" class="service-link">Book a service →</a>
       </div>
 
       <div class="service-card">
@@ -1598,7 +1653,7 @@
           <path d="M20 6l2 8h8l-6.5 5 2.5 8L20 22l-6 5 2.5-8L10 14h8z"/>
         </svg>
         <div class="service-title">After-Hours &amp; Weekends</div>
-        <p class="service-desc">We offer flexible availability including after-hours and weekend appointments — because A/C problems don't always happen at convenient times.</p>
+        <p class="service-desc">We offer flexible availability including after-hours and weekend appointments, because A/C problems don't always happen at convenient times.</p>
         <a href="tel:+61466825476" class="service-link">Call or Text Us →</a>
       </div>
 
@@ -1610,7 +1665,7 @@
         </svg>
         <div class="service-title">Residential &amp; Commercial</div>
         <p class="service-desc">From smaller residential systems to larger commercial setups, we handle installations, repairs, and servicing across both property types.</p>
-        <a href="#contact" class="service-link">Learn More →</a>
+        <a href="#contact" data-service="Commercial A/C Project" class="service-link">Get a quote →</a>
       </div>
 
       <div class="service-card">
@@ -1620,7 +1675,7 @@
         </svg>
         <div class="service-title">Performance Optimisation</div>
         <p class="service-desc">We analyse the system and diagnose any present issues. We'll outline the rectifications required and let you decide on what to do.</p>
-        <a href="#contact" class="service-link">Learn More →</a>
+        <a href="#contact" data-service="Other" class="service-link">Ask us →</a>
       </div>
 
     </div>
@@ -1883,12 +1938,12 @@
           Owner-Operated.<br /><em>Hands-On Every Job.</em>
         </h2>
         <p style="font-size: 15px; line-height: 1.7; color: rgba(30,27,75,0.6); margin-top: 20px;">
-          REPAIR HVAC SERVICES is run by the people who show up on the job. We're hands-on, transparent, and extremely honest — we don't push unnecessary upgrades or replacements. We provide clear options and let you choose what's right for you.
+          REPAIR HVAC SERVICES is run by the people who show up on the job. We're hands-on, transparent, and extremely honest. We don't push unnecessary upgrades or replacements. We provide clear options and let you choose what's right for you.
         </p>
         <ul class="checklist">
           <li>Mitsubishi Electric &amp; Daikin installers</li>
           <li>Repairs and servicing for all other brands</li>
-          <li>Transparent quoting — no hidden costs, no surprises</li>
+          <li>Transparent quoting with no hidden costs</li>
           <li>Strong communication throughout every stage of the job</li>
           <li>Continued support after work is completed</li>
           <li>After-hours and weekend appointments available</li>
@@ -1913,7 +1968,7 @@
         <div class="team-info">
           <div class="team-name">Zac Kennedy</div>
           <div class="team-role">Founder</div>
-          <p class="team-bio">Started REPAIR with a simple belief — quality A/C work shouldn't be hard to find. Zac leads every job with honesty and a commitment to getting it right the first time.</p>
+          <p class="team-bio">Started REPAIR with a simple belief: quality A/C work shouldn't be hard to find. Zac leads every job with honesty and a commitment to getting it right the first time.</p>
         </div>
       </div>
       <div class="team-card">
@@ -1947,17 +2002,17 @@
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
         <p class="testimonial-quote">"The guys came out last minute on Tuesday, had the quote through by Wednesday, and completed the rip-out and install by Saturday. Super efficient, clean, and professional. They left everything spotless and the aircon is working perfectly. Highly recommend."</p>
-        <div class="testimonial-author">Pat Lebreux — Local Guide</div>
+        <div class="testimonial-author">Pat Lebreux, Local Guide</div>
       </div>
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
         <p class="testimonial-quote">"Jack and his team provided exceptional service and dropped everything to fit us in over the weekend due to new tenants moving in. Couldn't be happier, installation was spot on, the boys cleaned up after themselves which is sometimes a rare thing. Top team very professional."</p>
-        <div class="testimonial-author">Rebecca Witt — Google Reviewer</div>
+        <div class="testimonial-author">Rebecca Witt, Google reviewer</div>
       </div>
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
         <p class="testimonial-quote">"I have recently had two air cons installed by these guys. They were extremely professional from start to finish. Very knowledgeable and helpful throughout the whole process. I can highly recommend Zac, Jack and their whole team — a pleasure to deal with and very competitive in pricing."</p>
-        <div class="testimonial-author">Tammy Rielly — Google Reviewer</div>
+        <div class="testimonial-author">Tammy Rielly, Google reviewer</div>
       </div>
     </div>
 
@@ -1983,7 +2038,7 @@
           <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
         </button>
         <div class="faq-body"><div class="faq-body-inner">
-          <p class="faq-answer">Most of the time, it's caused by a blocked drain. When your system gets dirty — like blocked filters or a dusty coil — airflow is reduced and it can cause the system to produce water excessively. This can overflow the drain pan or block the drain, leading to leaks. Regular servicing helps prevent this. If you'd like your system maintained by REPAIR HVAC Services, don't hesitate to get in touch.</p>
+          <p class="faq-answer">Most of the time, it's caused by a blocked drain. When your system gets dirty, like blocked filters or a dusty coil, airflow is reduced and it can cause the system to produce water excessively. This can overflow the drain pan or block the drain, leading to leaks. Regular servicing helps prevent this. If you'd like your system maintained by REPAIR HVAC Services, don't hesitate to get in touch.</p>
         </div></div>
       </div>
 
@@ -2009,12 +2064,12 @@
 
       <div class="faq-item">
         <button class="faq-btn" aria-expanded="false">
-          How often should I service my air conditioner — and what does a service include?
+          How often should I service my air conditioner, and what does a service include?
           <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
         </button>
         <div class="faq-body"><div class="faq-body-inner">
           <div class="faq-answer">
-            <p>A good rule of thumb is once every 12 months, depending on how often you run the system. In between, you can clean your return air filter as needed — our technicians can show you how when we attend.</p>
+            <p>A good rule of thumb is once every 12 months, depending on how often you run the system. In between, you can clean your return air filter as needed. Our technicians can show you how when we attend.</p>
             <p style="margin-top:0.75rem;">A general service by REPAIR HVAC Services includes:</p>
             <ul>
               <li>Test system operation on full load and ensure adequate airflow</li>
@@ -2036,7 +2091,7 @@
           <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
         </button>
         <div class="faq-body"><div class="faq-body-inner">
-          <p class="faq-answer">Yes. We're happy to attend site and gather all necessary details to provide a free quote. Any information you can provide upfront — such as floor plans — is encouraged. Free installation quotes are valid for one month.</p>
+          <p class="faq-answer">Yes. We're happy to attend site and gather all necessary details to provide a free quote. Any information you can provide upfront, such as floor plans, helps. Free installation quotes are valid for one month.</p>
         </div></div>
       </div>
 
@@ -2062,7 +2117,7 @@
           Let's Talk About<br /><em>Your Project</em>
         </h2>
         <p style="font-size: 15px; line-height: 1.7; color: rgba(30,27,75,0.6); margin-top: 20px; max-width: 380px;">
-          Fill in the form and we'll get back to you promptly. Prefer to talk? Call or text Zac or Jack directly — we're also available after hours and on weekends.
+          Fill in the form and we'll get back to you promptly. Prefer to talk? Call or text Zac or Jack directly. We're also available after hours and on weekends.
         </p>
         <p style="margin-top: 12px; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(30,27,75,0.35);">No pressure, just honest advice</p>
         <div class="contact-info-block">
@@ -2175,7 +2230,7 @@
 
       <!-- Col 1: Brand + socials -->
       <div class="footer-brand">
-        <img src="BRAND_ASSETS/REP_1_SVG_-_Repair_HVAC_Services-removebg-preview.png" alt="REPAIR HVAC Services" />
+        <img src="BRAND_ASSETS/repair-logo-trim.png" alt="REPAIR HVAC Services" width="321" height="78" />
         <p class="footer-tagline">A/C installation, repairs, and maintenance. Serving the Greater Sydney area with honest, quality work.</p>
         <div class="footer-socials">
           <a href="https://www.instagram.com/repairhvacs?igsh=MWMyYmE5NHUxOWYy" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
@@ -2216,8 +2271,8 @@
       <div>
         <div class="footer-col-title">Contact &amp; Hours</div>
         <ul class="footer-links">
-          <li><a href="tel:+61466825476">Zac — 0466 825 476</a></li>
-          <li><a href="tel:+61449622010">Jack — 0449 622 010</a></li>
+          <li><a href="tel:+61466825476">Zac: 0466 825 476</a></li>
+          <li><a href="tel:+61449622010">Jack: 0449 622 010</a></li>
           <li><a href="mailto:info@repairhvacs.com.au">info@repairhvacs.com.au</a></li>
           <li class="footer-note">Greater Sydney &amp; Surrounding Suburbs</li>
           <li class="footer-note" style="margin-top:6px;">Available after hours &amp; weekends</li>
@@ -2345,5 +2400,12 @@
     })();
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
+  <div class="mcall" role="navigation" aria-label="Quick contact">
+    <a href="tel:+61466825476" class="mcall-call">Call Zac</a>
+    <a href="#contact" class="mcall-quote">Get a quote</a>
+  </div>
+  <script>
+    document.querySelectorAll('[data-service]').forEach(function(a){a.addEventListener('click',function(){var sel=document.querySelector('#contact select[name="service"]');if(!sel)return;var v=a.getAttribute('data-service');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===v){sel.selectedIndex=i;break;}}});});
+  </script>
 </body>
 </html>
