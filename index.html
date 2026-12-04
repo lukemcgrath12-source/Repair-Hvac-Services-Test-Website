@@ -1430,6 +1430,71 @@
       .mcall .mcall-quote{border:1.5px solid #1E1B4B;color:#1E1B4B;}
       .mcall a:active{transform:scale(.97);}
     }
+
+    /* ── LPS-style layout, Dec 2026 ── */
+    .rp-hero{padding:136px 24px 0;max-width:1400px;margin:0 auto;}
+    .rp-hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:12px;}
+    .rp-hero-photo{position:relative;margin:0;border-radius:22px;overflow:hidden;min-height:560px;background:#e9e9f1;}
+    .rp-hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;}
+    .rp-hero-photo figcaption{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;background:#fff;color:#1E1B4B;font-size:13px;font-weight:500;padding:9px 14px;border-radius:999px;box-shadow:0 6px 18px -8px rgba(30,27,75,.4);}
+    .dot{width:8px;height:8px;border-radius:50%;background:#0D7A7A;box-shadow:0 0 0 4px rgba(13,122,122,.18);}
+    .rp-hero-card{background:#f2f2f7;border-radius:22px;padding:64px 56px;display:flex;flex-direction:column;justify-content:center;}
+    .rp-place{font-size:14px;color:#0D7A7A;font-weight:500;margin-bottom:18px;}
+    .rp-h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(40px,4.6vw,68px);line-height:1.02;letter-spacing:-.02em;color:#1E1B4B;margin-bottom:22px;}
+    .stop{color:#0D7A7A;}
+    .rp-sub{font-size:17px;line-height:1.65;color:rgba(30,27,75,.8);max-width:500px;margin-bottom:30px;}
+    .rp-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px;}
+    .rp-btn{display:inline-flex;align-items:center;gap:9px;height:50px;padding:0 22px;border-radius:12px;font-size:15px;font-weight:600;text-decoration:none;transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .2s;}
+    .rp-btn:hover{transform:translateY(-2px);} .rp-btn:active{transform:scale(.97);}
+    .rp-btn:focus-visible,.sv-card:focus-visible{outline:2px solid #0D7A7A;outline-offset:3px;}
+    .rp-btn--teal{background:#0D7A7A;color:#fff;} .rp-btn--teal:hover{background:#0a6464;}
+    .rp-btn--line{border:1.5px solid rgba(30,27,75,.2);color:#1E1B4B;background:#fff;}
+    .rp-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:22px;border-top:1px solid rgba(30,27,75,.1);}
+    .rp-chips li{font-size:13px;font-weight:500;color:rgba(30,27,75,.75);}
+    .rp-facts{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px;}
+    .rp-facts li{background:#f2f2f7;border-radius:18px;padding:22px 24px;}
+    .rp-facts strong{display:block;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(24px,2.4vw,34px);line-height:1.1;color:#1E1B4B;margin-bottom:6px;}
+    .rp-facts span{font-size:13px;line-height:1.45;color:rgba(30,27,75,.72);}
+    .rp-facts .is-dark{background:#1E1B4B;} .rp-facts .is-dark strong{color:#fff;} .rp-facts .is-dark span{color:rgba(255,255,255,.78);}
+    .rp-services{max-width:1400px;margin:0 auto;padding:110px 24px 90px !important;}
+    .rp-h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(32px,4vw,56px);line-height:1.05;letter-spacing:-.02em;color:#1E1B4B;text-align:center;margin-bottom:44px;}
+    .sv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+    .sv-card{position:relative;display:block;min-height:400px;border-radius:20px;overflow:hidden;text-decoration:none;background:#1E1B4B;color:#fff;}
+    .sv-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+    .sv-card:hover img{transform:scale(1.04);}
+    .sv-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,27,75,0) 35%,rgba(30,27,75,.88) 100%);}
+    .sv-body{position:absolute;left:24px;right:80px;bottom:24px;display:flex;flex-direction:column;gap:8px;}
+    .sv-title{font-family:'DM Serif Display',Georgia,serif;font-size:30px;line-height:1.05;}
+    .sv-desc{font-size:14px;line-height:1.5;color:rgba(255,255,255,.85);}
+    .sv-more{font-size:13px;font-weight:600;margin-top:4px;}
+    .sv-go{position:absolute;right:16px;bottom:16px;width:48px;height:48px;border-radius:14px;background:#0D7A7A;display:flex;align-items:center;justify-content:center;color:#fff;transition:transform .25s cubic-bezier(.34,1.56,.64,1);}
+    .sv-card:hover .sv-go{transform:rotate(-8deg) scale(1.06);}
+    .sv-card--call{background:#0D7A7A;}
+    .sv-card--call .sv-go{background:#fff;color:#0D7A7A;}
+    .sv-live{position:absolute;left:24px;top:24px;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:7px 12px;border-radius:999px;font-size:12px;font-weight:600;}
+    .sv-card--call .dot{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25);}
+    .sv-num{font-family:'DM Serif Display',Georgia,serif;font-size:32px;margin-top:6px;}
+    #about .feature-image{border-radius:22px;overflow:hidden;margin:12px;}
+    #about .feature-content{border-radius:22px;margin:12px 12px 12px 0;}
+    .testimonial-card,.faq-item,.contact-form input,.contact-form select,.contact-form textarea{border-radius:12px;}
+    .contact-form .btn-primary{border-radius:12px;}
+    @media (max-width:1024px){
+      .rp-hero-grid{grid-template-columns:1fr;}
+      .rp-hero-photo{min-height:360px;order:2;}
+      .rp-hero-card{padding:40px 28px;}
+      .rp-facts{grid-template-columns:1fr 1fr;}
+      .sv-grid{grid-template-columns:1fr 1fr;}
+    }
+    @media (max-width:768px){
+      .rp-hero{padding:88px 12px 0;}
+      .rp-hero-card{padding:32px 22px;border-radius:18px;}
+      .rp-hero-photo{min-height:300px;border-radius:18px;}
+      .rp-h1{font-size:clamp(34px,9vw,44px);}
+      .rp-actions{flex-direction:column;} .rp-btn{justify-content:center;}
+      .rp-services{padding:72px 12px 56px !important;}
+      .sv-grid{grid-template-columns:1fr;} .sv-card{min-height:320px;}
+      #about .feature-content{margin:0 12px 12px;}
+    }
   </style>
 <script type="application/ld+json">
 {
@@ -1585,99 +1650,72 @@
   </div>
 
   <!-- ══════════════════════ HERO ══════════════════════ -->
-  <div class="hero hero--split">
-    <div class="hero-bg" aria-hidden="true"></div>
-    <div class="hero-content hero-inner">
-      <p class="hero-place">A/C installation, repairs and servicing across Greater Sydney</p>
-      <h1 class="hero-heading">Air conditioning, installed and fixed properly.</h1>
-      <p class="hero-sub">You deal with Zac and Jack, the two owners who do the work. Honest advice, clear quotes, and after hours or weekend visits when you need them.</p>
-      <div class="hero-actions">
-        <a href="tel:+61466825476" class="btn-primary hero-call"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call Zac 0466 825 476</a>
-        <a href="#contact" class="btn-ghost hero-quote">Get a free quote</a>
+  <section class="rp-hero" aria-label="REPAIR HVAC SERVICES">
+    <div class="rp-hero-grid">
+      <figure class="rp-hero-photo">
+        <img src="img/work-4.webp" alt="Wall mounted split system installed by REPAIR HVAC SERVICES" width="960" height="1280" fetchpriority="high">
+        <figcaption><span class="dot" aria-hidden="true"></span>After hours and weekends. Licence 492196C</figcaption>
+      </figure>
+      <div class="rp-hero-card hero-inner">
+        <p class="rp-place">A/C installation, repairs and servicing across Greater Sydney</p>
+        <h1 class="rp-h1">Air conditioning, installed and fixed properly<span class="stop">.</span></h1>
+        <p class="rp-sub">You deal with Zac and Jack, the two owners who do the work. Honest advice, clear quotes, and visits after hours or on weekends when you need them.</p>
+        <div class="rp-actions">
+          <a href="#contact" class="rp-btn rp-btn--teal">Get a free quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+          <a href="tel:+61466825476" class="rp-btn rp-btn--line"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>0466 825 476</a>
+        </div>
+        <ul class="rp-chips">
+          <li>Installation</li><li>Repairs</li><li>Servicing</li><li>Commercial</li><li>All brands</li>
+        </ul>
       </div>
-      <ul class="hero-trust">
-        <li>Mitsubishi Electric and Daikin installers</li>
-        <li>Licence 492196C</li>
-        <li>Refrigerant authorisation AU068831</li>
-        <li>After hours and weekends</li>
-      </ul>
     </div>
-    <figure class="hero-photo">
-      <img src="img/zac-and-jack.webp" alt="Zac Kennedy and Jack Shuetrim, owners of REPAIR HVAC SERVICES" width="800" height="600" fetchpriority="high">
-      <figcaption>Zac and Jack, owners</figcaption>
-    </figure>
-  </div>
-
+    <ul class="rp-facts">
+      <li><strong>2</strong><span>Owners on every job, Zac and Jack</span></li>
+      <li class="is-dark"><strong>All brands</strong><span>Repaired and serviced, not just what we install</span></li>
+      <li><strong>Mitsubishi + Daikin</strong><span>Installers, backed by manufacturer warranty</span></li>
+      <li><strong>After hours</strong><span>Plus weekend appointments</span></li>
+    </ul>
+  </section>
 
   <!-- ══════════════════════ SERVICES ══════════════════════ -->
-  <section id="services">
-    <div class="eyebrow">What We Do</div>
-    <h2 class="section-heading">
-      A/C Installation,<br />
-      <em>Repairs &amp; Maintenance</em>
-    </h2>
-    <div class="services-grid">
-
-      <div class="service-card">
-        <svg class="service-icon" fill="none" viewBox="0 0 40 40" stroke="currentColor" stroke-width="1.5">
-          <rect x="4" y="8" width="32" height="20" rx="2"/>
-          <path d="M12 8v24M28 8v24M4 18h32"/>
-        </svg>
-        <div class="service-title">A/C Installation</div>
-        <p class="service-desc">We install premium Mitsubishi Electric and Daikin systems for homes and businesses, sized correctly, installed cleanly, and backed by manufacturer warranty.</p>
-        <a href="/ac-installation-sydney" class="service-link">See A/C installation →</a>
-      </div>
-
-      <div class="service-card">
-        <svg class="service-icon" fill="none" viewBox="0 0 40 40" stroke="currentColor" stroke-width="1.5">
-          <circle cx="20" cy="20" r="14"/>
-          <path d="M20 12v8l5 3"/>
-        </svg>
-        <div class="service-title">Repairs &amp; Diagnostics</div>
-        <p class="service-desc">We repair all brands, not just the ones we install. We'll explain exactly what's wrong and give you clear options before any work begins.</p>
-        <a href="#contact" data-service="A/C Repair / Diagnostics" class="service-link">Book a repair →</a>
-      </div>
-
-      <div class="service-card">
-        <svg class="service-icon" fill="none" viewBox="0 0 40 40" stroke="currentColor" stroke-width="1.5">
-          <path d="M8 32V16l12-8 12 8v16"/>
-          <rect x="16" y="22" width="8" height="10"/>
-        </svg>
-        <div class="service-title">Servicing &amp; Maintenance</div>
-        <p class="service-desc">Regular general servicing ensures efficient operation and prolongs your system's lifespan. We service all brands and report honestly on what we find.</p>
-        <a href="#contact" data-service="Maintenance &amp; Servicing" class="service-link">Book a service →</a>
-      </div>
-
-      <div class="service-card">
-        <svg class="service-icon" fill="none" viewBox="0 0 40 40" stroke="currentColor" stroke-width="1.5">
-          <path d="M20 6l2 8h8l-6.5 5 2.5 8L20 22l-6 5 2.5-8L10 14h8z"/>
-        </svg>
-        <div class="service-title">After-Hours &amp; Weekends</div>
-        <p class="service-desc">We offer flexible availability including after-hours and weekend appointments, because A/C problems don't always happen at convenient times.</p>
-        <a href="tel:+61466825476" class="service-link">Call or Text Us →</a>
-      </div>
-
-      <div class="service-card">
-        <svg class="service-icon" fill="none" viewBox="0 0 40 40" stroke="currentColor" stroke-width="1.5">
-          <path d="M10 34V20c0-5.5 4.5-10 10-10s10 4.5 10 10v14"/>
-          <path d="M6 34h28"/>
-          <path d="M16 34v-8h8v8"/>
-        </svg>
-        <div class="service-title">Residential &amp; Commercial</div>
-        <p class="service-desc">From smaller residential systems to larger commercial setups, we handle installations, repairs, and servicing across both property types.</p>
-        <a href="#contact" data-service="Commercial A/C Project" class="service-link">Get a quote →</a>
-      </div>
-
-      <div class="service-card">
-        <svg class="service-icon" fill="none" viewBox="0 0 40 40" stroke="currentColor" stroke-width="1.5">
-          <path d="M20 10c-5.5 0-10 4.5-10 10 0 4 2.5 7.5 6 9v3h8v-3c3.5-1.5 6-5 6-9 0-5.5-4.5-10-10-10z"/>
-          <path d="M17 32h6"/>
-        </svg>
-        <div class="service-title">Performance Optimisation</div>
-        <p class="service-desc">We analyse the system and diagnose any present issues. We'll outline the rectifications required and let you decide on what to do.</p>
-        <a href="#contact" data-service="Other" class="service-link">Ask us →</a>
-      </div>
-
+  <section id="services" class="rp-services">
+    <h2 class="rp-h2">Everything your A/C needs, done properly<span class="stop">.</span></h2>
+    <div class="sv-grid">
+        <a class="sv-card" href="/ac-installation-sydney">
+          <img src="img/work-2.webp" alt="" loading="lazy">
+          <span class="sv-shade"></span>
+          <span class="sv-body"><span class="sv-title">Installation</span><span class="sv-desc">Mitsubishi Electric and Daikin systems, sized right and installed cleanly.</span><span class="sv-more">See installation</span></span>
+          <span class="sv-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+        <a class="sv-card" href="#contact" data-service="A/C Repair / Diagnostics">
+          <img src="img/work-1.webp" alt="" loading="lazy">
+          <span class="sv-shade"></span>
+          <span class="sv-body"><span class="sv-title">Repairs</span><span class="sv-desc">All brands, not just the ones we install. Clear options before any work starts.</span><span class="sv-more">Book a repair</span></span>
+          <span class="sv-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+        <a class="sv-card" href="#contact" data-service="Maintenance &amp; Servicing">
+          <img src="img/job-2-after.webp" alt="" loading="lazy">
+          <span class="sv-shade"></span>
+          <span class="sv-body"><span class="sv-title">Servicing</span><span class="sv-desc">Filters, coils and drains cleaned, and an honest report on what we find.</span><span class="sv-more">Book a service</span></span>
+          <span class="sv-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+        <a class="sv-card" href="#contact" data-service="Commercial A/C Project">
+          <img src="img/work-5.webp" alt="" loading="lazy">
+          <span class="sv-shade"></span>
+          <span class="sv-body"><span class="sv-title">Homes and businesses</span><span class="sv-desc">From a single bedroom split to larger commercial systems.</span><span class="sv-more">Get a quote</span></span>
+          <span class="sv-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+        <a class="sv-card" href="#contact" data-service="Other">
+          <img src="img/work-6.webp" alt="" loading="lazy">
+          <span class="sv-shade"></span>
+          <span class="sv-body"><span class="sv-title">Performance checks</span><span class="sv-desc">We find why a system is struggling and tell you what it will take to fix.</span><span class="sv-more">Ask us</span></span>
+          <span class="sv-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+        <a class="sv-card sv-card--call" href="tel:+61466825476">
+          <span class="sv-live"><span class="dot" aria-hidden="true"></span>Call or text</span>
+          <span class="sv-body"><span class="sv-title">Something not working?</span><span class="sv-desc">No cooling, leaking water or strange noises. Call Zac and we will tell you straight what it needs.</span><span class="sv-num">0466 825 476</span></span>
+          <span class="sv-go"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        </a>
     </div>
   </section>
 
@@ -1935,7 +1973,7 @@
       <div class="feature-content">
         <div class="eyebrow">Who We Are</div>
         <h2 class="section-heading" style="font-size: clamp(28px, 3.5vw, 48px);">
-          Owner-Operated.<br /><em>Hands-On Every Job.</em>
+          Owner run, hands on every job<span class="stop">.</span>
         </h2>
         <p style="font-size: 15px; line-height: 1.7; color: rgba(30,27,75,0.6); margin-top: 20px;">
           REPAIR HVAC SERVICES is run by the people who show up on the job. We're hands-on, transparent, and extremely honest. We don't push unnecessary upgrades or replacements. We provide clear options and let you choose what's right for you.
