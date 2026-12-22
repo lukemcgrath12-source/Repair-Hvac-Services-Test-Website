@@ -10,13 +10,9 @@
   "telephone": "+61466825476",
   "email": "info@repairhvacs.com.au",
   "description": "Owner-operated air conditioning installation, repairs and servicing across Greater Sydney. Mitsubishi Electric and Daikin installs.",
-  "areaServed": [
-    "Sydney", "Parramatta", "Chatswood", "Hornsby", "Penrith",
-    "Liverpool", "Campbelltown", "Sutherland", "Cronulla", "Hurstville",
-    "Bankstown", "Blacktown", "Castle Hill", "Ryde", "Manly"
-  ],
+  "areaServed": ["Monterey", "Kogarah", "Rockdale", "Brighton-le-Sands", "Ramsgate", "Sans Souci", "Hurstville", "Bexley", "Sutherland", "Miranda", "Caringbah", "Cronulla", "St George", "Sutherland Shire"],
   "priceRange": "$$",
-  "openingHours": "Mo-Su 07:00-20:00",
+  "openingHours": "Mo-Su 00:00-24:00",
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "HVAC Services",
@@ -43,11 +39,13 @@
   "email": "info@repairhvacs.com.au",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Sydney",
+    "streetAddress": "197-199 President Avenue",
+    "addressLocality": "Monterey",
+    "postalCode": "2217",
     "addressRegion": "NSW",
     "addressCountry": "AU"
   },
-  "areaServed": "Greater Sydney",
+  "areaServed": ["Monterey", "Kogarah", "Rockdale", "Brighton-le-Sands", "Ramsgate", "Sans Souci", "Hurstville", "Bexley", "Sutherland", "Miranda", "Caringbah", "Cronulla", "St George", "Sutherland Shire"],
   "openingHours": "Mo-Su 00:00-24:00",
   "priceRange": "$$"
 }
@@ -912,6 +910,98 @@
     .photo-txt{display:flex;flex-direction:column;font-family:'DM Sans',sans-serif}
     .photo-txt b{font-size:14px;font-weight:500;color:#1E1B4B}
     .photo-count{font-size:12px;color:rgba(30,27,75,0.5);margin-top:2px}
+.mcall{display:none;}
+    @media (max-width:768px){
+      .mcall{position:fixed;left:0;right:0;bottom:0;z-index:900;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 20px rgba(30,27,75,.14);}
+      .mcall a{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:4px;font-size:15px;font-weight:600;text-decoration:none;}
+      .mcall .mcall-call{background:#0D7A7A;color:#fff;}
+      .mcall .mcall-quote{border:1.5px solid #1E1B4B;color:#1E1B4B;}
+      .mcall a:active{transform:scale(.97);}
+    }
+
+    /* ── LPS-style layout, Dec 2026 ── */
+    .rp-hero{padding:136px 24px 0;max-width:1400px;margin:0 auto;}
+    .rp-hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:12px;}
+    .rp-hero-photo{position:relative;margin:0;border-radius:22px;overflow:hidden;min-height:560px;background:#e9e9f1;}
+    .rp-hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;}
+    .rp-hero-photo figcaption{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;background:#fff;color:#1E1B4B;font-size:13px;font-weight:500;padding:9px 14px;border-radius:999px;box-shadow:0 6px 18px -8px rgba(30,27,75,.4);}
+    .dot{width:8px;height:8px;border-radius:50%;background:#0D7A7A;box-shadow:0 0 0 4px rgba(13,122,122,.18);}
+    .rp-hero-card{background:#f2f2f7;border-radius:22px;padding:64px 56px;display:flex;flex-direction:column;justify-content:center;}
+    .rp-place{font-size:14px;color:#0D7A7A;font-weight:500;margin-bottom:18px;}
+    .rp-h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(40px,4.6vw,68px);line-height:1.02;letter-spacing:-.02em;color:#1E1B4B;margin-bottom:22px;}
+    .stop{color:#0D7A7A;}
+    .rp-sub{font-size:17px;line-height:1.65;color:rgba(30,27,75,.8);max-width:500px;margin-bottom:30px;}
+    .rp-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px;}
+    .rp-btn{display:inline-flex;align-items:center;gap:9px;height:50px;padding:0 22px;border-radius:12px;font-size:15px;font-weight:600;text-decoration:none;transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .2s;}
+    .rp-btn:hover{transform:translateY(-2px);} .rp-btn:active{transform:scale(.97);}
+    .rp-btn:focus-visible,.sv-card:focus-visible{outline:2px solid #0D7A7A;outline-offset:3px;}
+    .rp-btn--teal{background:#0D7A7A;color:#fff;} .rp-btn--teal:hover{background:#0a6464;}
+    .rp-btn--line{border:1.5px solid rgba(30,27,75,.2);color:#1E1B4B;background:#fff;}
+    .rp-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:22px;border-top:1px solid rgba(30,27,75,.1);}
+    .rp-chips li{font-size:13px;font-weight:500;color:rgba(30,27,75,.75);}
+    .rp-facts{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px;}
+    .rp-facts li{background:#f2f2f7;border-radius:18px;padding:22px 24px;}
+    .rp-facts strong{display:block;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(24px,2.4vw,34px);line-height:1.1;color:#1E1B4B;margin-bottom:6px;}
+    .rp-facts span{font-size:13px;line-height:1.45;color:rgba(30,27,75,.72);}
+    .rp-facts .is-dark{background:#1E1B4B;} .rp-facts .is-dark strong{color:#fff;} .rp-facts .is-dark span{color:rgba(255,255,255,.78);}
+    .rp-services{max-width:1400px;margin:0 auto;padding:110px 24px 90px !important;}
+    .rp-h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(32px,4vw,56px);line-height:1.05;letter-spacing:-.02em;color:#1E1B4B;text-align:center;margin-bottom:44px;}
+    .sv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+    .sv-card{position:relative;display:block;min-height:400px;border-radius:20px;overflow:hidden;text-decoration:none;background:#1E1B4B;color:#fff;}
+    .sv-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+    .sv-card:hover img{transform:scale(1.04);}
+    .sv-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,27,75,0) 35%,rgba(30,27,75,.88) 100%);}
+    .sv-body{position:absolute;left:24px;right:80px;bottom:24px;display:flex;flex-direction:column;gap:8px;}
+    .sv-title{font-family:'DM Serif Display',Georgia,serif;font-size:30px;line-height:1.05;}
+    .sv-desc{font-size:14px;line-height:1.5;color:rgba(255,255,255,.85);}
+    .sv-more{font-size:13px;font-weight:600;margin-top:4px;}
+    .sv-go{position:absolute;right:16px;bottom:16px;width:48px;height:48px;border-radius:14px;background:#0D7A7A;display:flex;align-items:center;justify-content:center;color:#fff;transition:transform .25s cubic-bezier(.34,1.56,.64,1);}
+    .sv-card:hover .sv-go{transform:rotate(-8deg) scale(1.06);}
+    .sv-card--call{background:#0D7A7A;}
+    .sv-card--call .sv-go{background:#fff;color:#0D7A7A;}
+    .sv-live{position:absolute;left:24px;top:24px;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:7px 12px;border-radius:999px;font-size:12px;font-weight:600;}
+    .sv-card--call .dot{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25);}
+    .sv-num{font-family:'DM Serif Display',Georgia,serif;font-size:32px;margin-top:6px;}
+    #about .feature-image{border-radius:22px;overflow:hidden;margin:12px;}
+    #about .feature-content{border-radius:22px;margin:12px 12px 12px 0;}
+    .testimonial-card,.faq-item,.contact-form input,.contact-form select,.contact-form textarea{border-radius:12px;}
+    .contact-form .btn-primary{border-radius:12px;}
+    @media (max-width:1024px){
+      .rp-hero-grid{grid-template-columns:1fr;}
+      .rp-hero-photo{min-height:360px;order:2;}
+      .rp-hero-card{padding:40px 28px;}
+      .rp-facts{grid-template-columns:1fr 1fr;}
+      .sv-grid{grid-template-columns:1fr 1fr;}
+    }
+    @media (max-width:768px){
+      .rp-hero{padding:88px 12px 0;}
+      .rp-hero-card{padding:32px 22px;border-radius:18px;}
+      .rp-hero-photo{min-height:300px;border-radius:18px;}
+      .rp-h1{font-size:clamp(34px,9vw,44px);}
+      .rp-actions{flex-direction:column;} .rp-btn{justify-content:center;}
+      .rp-services{padding:72px 12px 56px !important;}
+      .sv-grid{grid-template-columns:1fr;} .sv-card{min-height:320px;}
+      #about .feature-content{margin:0 12px 12px;}
+    }
+    /* ── inner pages, Dec 2026 ── */
+    .mcall a:focus-visible{outline:2px solid #9fd8d8;outline-offset:3px;}
+    .rv-one{max-width:1400px;margin:0 auto;padding:12px 24px 0;}
+    .rv-one-card{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;background:#1E1B4B;color:#fff;border-radius:22px;padding:44px 48px;}
+    .rv-one-g{width:52px;height:52px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;}
+    .rv-one-stars{color:#F5B83D;letter-spacing:3px;font-size:15px;margin-bottom:12px;}
+    .rv-one-q{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(20px,2.1vw,28px);line-height:1.35;margin-bottom:16px;}
+    .rv-one-by{font-size:14px;color:rgba(255,255,255,.75);}
+    .rv-one-by a{color:#9fd8d8;margin-left:10px;}
+    .rv-one-by a:hover{color:#fff;} .rv-one-by a:focus-visible{outline:2px solid #9fd8d8;outline-offset:3px;}
+    .area-links{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+    .area-links a{display:inline-block;padding:8px 14px;border-radius:999px;border:1.5px solid rgba(30,27,75,.15);font-size:13px;font-weight:500;color:#1E1B4B;text-decoration:none;transition:transform .2s cubic-bezier(.34,1.56,.64,1),border-color .2s;}
+    .area-links a:hover{border-color:#0D7A7A;transform:translateY(-1px);} .area-links a:active{transform:scale(.97);}
+    .area-links a:focus-visible{outline:2px solid #0D7A7A;outline-offset:2px;}
+    .area-links a[aria-current]{background:#0D7A7A;border-color:#0D7A7A;color:#fff;}
+    .footer-areas{font-size:13px;line-height:1.9;color:rgba(30,27,75,.55);margin-top:6px;}
+    .footer-areas a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(30,27,75,.15);}
+    .footer-areas a:hover{color:#0D7A7A;} .footer-areas a:focus-visible{outline:2px solid #0D7A7A;outline-offset:2px;}
+    @media (max-width:768px){.rv-one{padding:12px 12px 0;}.rv-one-card{grid-template-columns:1fr;padding:30px 24px;gap:16px;border-radius:18px;}}
 </style>
   <!-- Metricool Analytics -->
   <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"3e65b5a1bb5174c0ff529522dd25af94"})});</script>
@@ -977,13 +1067,7 @@
       <img src="BRAND_ASSETS/REP_1_SVG_-_Repair_HVAC_Services-removebg-preview.png" alt="REPAIR HVAC Services" />
     </a>
     <ul class="nav-links">
-      <li><a href="index.html#services">Services</a></li>
-      <li><a href="ac-installation-sydney.html">AC Installation</a></li>
-      <li><a href="ac-repairs-sydney" style="color: var(--teal-light);">Repairs</a></li>
-      <li><a href="ac-servicing-sydney">Servicing</a></li>
-      <li><a href="index.html#about">About</a></li>
-      <li><a href="index.html#team">Team</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="/ac-installation-sydney">Installation</a></li><li><a href="/ac-repairs-sydney" aria-current="page" style="color: var(--teal-light);">Repairs</a></li><li><a href="/ac-servicing-sydney">Servicing</a></li><li><a href="/ducted-air-conditioning-sydney">Ducted</a></li><li><a href="/reverse-cycle-heating-sydney">Heating</a></li><li><a href="/commercial-strata-air-conditioning">Commercial</a></li><li><a href="/#contact">Contact</a></li>
     </ul>
     <div class="nav-mobile-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -993,33 +1077,37 @@
   <!-- Mobile nav drawer -->
   <div class="nav-drawer" id="navDrawer" aria-hidden="true">
     <ul>
-      <li><a href="index.html#services">Services</a></li>
-      <li><a href="ac-installation-sydney.html">AC Installation</a></li>
-      <li><a href="ac-repairs-sydney">Repairs</a></li>
-      <li><a href="ac-servicing-sydney">Servicing</a></li>
-      <li><a href="index.html#about">About</a></li>
-      <li><a href="index.html#team">Team</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="/ac-installation-sydney">Installation</a></li><li><a href="/ac-repairs-sydney">Repairs</a></li><li><a href="/ac-servicing-sydney">Servicing</a></li><li><a href="/ducted-air-conditioning-sydney">Ducted</a></li><li><a href="/reverse-cycle-heating-sydney">Heating</a></li><li><a href="/commercial-strata-air-conditioning">Commercial</a></li><li><a href="/#contact">Contact</a></li>
     </ul>
   </div>
 
   <!-- ══════════════════════ HERO ══════════════════════ -->
-  <div class="hero">
-    <div class="hero-bg">
-      <div class="aurora-layer"></div>
-    </div>
-    <div class="hero-content">
-      <p class="hero-eyebrow">Air conditioning repairs across Greater Sydney</p>
-      <h1 class="hero-heading">
-        Air Conditioning<br /><em>Repairs Sydney</em>
-      </h1>
-      <p class="hero-sub">All brands, not just the ones we install. We find the fault, tell you straight what it needs, and fix it properly.</p>
-      <div class="hero-actions">
-        <a href="#contact" class="btn-primary">Book a Repair</a>
-        <a href="tel:+61466825476" class="btn-ghost">Call or Text Us</a>
+  <section class="rp-hero" aria-label="Air conditioning repairs, all brands">
+    <div class="rp-hero-grid">
+      <figure class="rp-hero-photo">
+        <img src="img/wiring-check.webp" alt="Technician checking the wiring on an outdoor air conditioning unit" width="900" height="1200" fetchpriority="high">
+        <figcaption><span class="dot" aria-hidden="true"></span>All brands, after hours and weekends</figcaption>
+      </figure>
+      <div class="rp-hero-card hero-inner">
+        <p class="rp-place">Air conditioning repairs, St George, Sutherland Shire and Sydney</p>
+        <h1 class="rp-h1">Air conditioning repairs, all brands<span class="stop">.</span></h1>
+        <p class="rp-sub">Not cooling, leaking, throwing an error code or making a noise. We find the actual fault, tell you straight what it needs, and fix it properly.</p>
+        <div class="rp-actions">
+          <a href="#contact" class="rp-btn rp-btn--teal">Book a repair <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+          <a href="tel:+61466825476" class="rp-btn rp-btn--line"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>0466 825 476</a>
+        </div>
+        <ul class="rp-chips">
+          <li>Not cooling</li><li>Leaking</li><li>Error codes</li><li>Noisy units</li><li>Won't turn on</li>
+        </ul>
       </div>
     </div>
-  </div>
+    <ul class="rp-facts">
+      <li><strong>5.0</strong><span>From 13 Google reviews</span></li>
+      <li class="is-dark"><strong>All brands</strong><span>Repaired and serviced, not just what we install</span></li>
+      <li><strong>Zac + Jack</strong><span>The two owners do the work</span></li>
+      <li><strong>After hours</strong><span>Plus weekend appointments</span></li>
+    </ul>
+  </section>
 
   <!-- ══════════════════════ WHY REPAIR ══════════════════════ -->
   <section id="about" style="padding: 0;">
@@ -1044,6 +1132,19 @@
         <a href="#contact" class="btn-primary" style="margin-top: 36px; align-self: flex-start;">Book a Repair</a>
       </div>
     </div>
+  </section>
+
+
+  <!-- ══════════════════════ REVIEW ══════════════════════ -->
+  <section class="rv-one" aria-label="Google review">
+    <figure class="rv-one-card">
+      <span class="rv-one-g"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></span>
+      <div>
+        <div class="rv-one-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote class="rv-one-q">"Zac and Jack did an awesome job on repairing my aircon unit just in time for summer. The boys were super reliable and very well mannered and will be definitely calling them up if any issues arise in the future"</blockquote>
+        <figcaption class="rv-one-by">Jack Mahoney, Google review <a href="https://www.google.com/maps/place/?q=place_id:ChIJVXQ1CbW3EmsR4AFnDXeUp7A" target="_blank" rel="noopener">Read all 13 reviews</a></figcaption>
+      </div>
+    </figure>
   </section>
 
   <!-- ══════════════════════ WHAT'S INCLUDED ══════════════════════ -->
@@ -1244,8 +1345,8 @@
             </div>
             <div>
               <div class="contact-info-label">Service Area</div>
-              <div class="contact-info-value">Greater Sydney &amp; Surrounding Suburbs</div>
-              <p style="margin: 4px 0 0; font-size: 12px; line-height: 1.6; color: rgba(30,27,75,0.45);">Serving: Parramatta, Chatswood, Hornsby, Penrith, Liverpool, Campbelltown, Sutherland, Cronulla, Hurstville, Bankstown, Blacktown, Castle Hill, Ryde, Manly, North Sydney, Bondi, Randwick, Strathfield, Auburn, and surrounding suburbs.</p>
+              <div class="contact-info-value">St George, Sutherland Shire &amp; nearby</div>
+              <p style="margin: 4px 0 0; font-size: 12px; line-height: 1.6; color: rgba(30,27,75,0.45);">Based in Monterey. Working across St George, the Sutherland Shire and nearby suburbs, including Kogarah, Rockdale, Brighton-le-Sands, Hurstville, Sutherland, Miranda and Cronulla.</p>
             </div>
           </div>
         </div>
@@ -1265,12 +1366,14 @@
         <input type="email" name="email" placeholder="Email Address" autocomplete="email" required />
         <input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" required />
         <select name="service">
-          <option value="" disabled>Service Required</option>
+          <option value="" disabled style="color:rgba(30,27,75,0.4)">Service Required</option>
           <option>A/C Installation</option>
           <option selected>A/C Repair / Diagnostics</option>
           <option>Maintenance &amp; Servicing</option>
+          <option>Ducted Air Conditioning</option>
+          <option>Reverse Cycle Heating</option>
+          <option>Commercial / Strata / Real Estate</option>
           <option>Emergency Call-Out</option>
-          <option>Commercial A/C Project</option>
           <option>Other</option>
         </select>
         <textarea name="message" placeholder="What is happening with your system? Brand, error code, how long it has been doing it…"></textarea>
@@ -1291,16 +1394,18 @@
   <footer>
     <div class="footer-top">
       <div class="footer-brand">
-        <p class="footer-tagline">A/C installation, repairs, and maintenance. Serving the Greater Sydney area with honest, quality work.</p>
+        <p class="footer-tagline">A/C installation, repairs and servicing. Based in Monterey, working across St George and the Sutherland Shire.</p>
+        <p class="footer-areas">Areas: <a href="/air-conditioning-monterey">Monterey</a> · <a href="/air-conditioning-kogarah">Kogarah</a> · <a href="/air-conditioning-rockdale">Rockdale</a> · <a href="/air-conditioning-hurstville">Hurstville</a> · <a href="/air-conditioning-sutherland">Sutherland</a> · <a href="/air-conditioning-cronulla">Cronulla</a></p>
       </div>
       <div>
         <div class="footer-col-title">Services</div>
         <ul class="footer-links">
-          <li><a href="ac-installation-sydney.html">AC Installation</a></li>
-          <li><a href="/ac-repairs-sydney">AC Repairs</a></li>
-          <li><a href="/ac-servicing-sydney">AC Servicing</a></li>
-          <li><a href="index.html#services">Emergency 24/7</a></li>
-          <li><a href="index.html#services">Commercial HVAC</a></li>
+          <li><a href="/ac-installation-sydney">Installation</a></li>
+          <li><a href="/ac-repairs-sydney">Repairs</a></li>
+          <li><a href="/ac-servicing-sydney">Servicing</a></li>
+          <li><a href="/ducted-air-conditioning-sydney">Ducted A/C</a></li>
+          <li><a href="/reverse-cycle-heating-sydney">Reverse Cycle Heating</a></li>
+          <li><a href="/commercial-strata-air-conditioning">Commercial &amp; Strata</a></li>
         </ul>
       </div>
       <div>
@@ -1318,7 +1423,7 @@
           <li><a href="tel:+61466825476">Zac: 0466 825 476</a></li>
           <li><a href="tel:+61449622010">Jack: 0449 622 010</a></li>
           <li><a href="mailto:info@repairhvacs.com.au">info@repairhvacs.com.au</a></li>
-          <li style="color: rgba(30,27,75,0.45); font-size: 14px; line-height: 1.5;">Greater Sydney &amp;<br />Surrounding Suburbs</li>
+          <li style="color: rgba(30,27,75,0.45); font-size: 14px; line-height: 1.5;">St George &amp;<br />Sutherland Shire</li>
         </ul>
       </div>
     </div>
@@ -1406,5 +1511,9 @@
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
   <script src="/photo-upload.js"></script>
+  <div class="mcall" role="navigation" aria-label="Quick contact">
+    <a href="tel:+61466825476" class="mcall-call">Call Zac</a>
+    <a href="#contact" class="mcall-quote">Get a quote</a>
+  </div>
 </body>
 </html>

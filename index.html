@@ -10,13 +10,9 @@
   "telephone": "+61466825476",
   "email": "info@repairhvacs.com.au",
   "description": "Owner-operated air conditioning installation, repairs and servicing across Greater Sydney. Mitsubishi Electric and Daikin installs.",
-  "areaServed": [
-    "Sydney", "Parramatta", "Chatswood", "Hornsby", "Penrith",
-    "Liverpool", "Campbelltown", "Sutherland", "Cronulla", "Hurstville",
-    "Bankstown", "Blacktown", "Castle Hill", "Ryde", "Manly"
-  ],
+  "areaServed": ["Monterey", "Kogarah", "Rockdale", "Brighton-le-Sands", "Ramsgate", "Sans Souci", "Hurstville", "Bexley", "Sutherland", "Miranda", "Caringbah", "Cronulla", "St George", "Sutherland Shire"],
   "priceRange": "$$",
-  "openingHours": "Mo-Su 07:00-20:00",
+  "openingHours": "Mo-Su 00:00-24:00",
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "HVAC Services",
@@ -1353,7 +1349,7 @@
     .footer-links a:hover { color: #ffffff; }
     .footer-copy { color: rgba(242,237,230,0.35); }
 
-    /* Hero — keep light text on dark image background */
+    /* Hero , keep light text on dark image background */
     .hero-heading { color: #f2ede6; }
     .hero-sub { color: rgba(242,237,230,0.8); }
     .hero .btn-ghost { color: rgba(242,237,230,0.75); }
@@ -1361,7 +1357,7 @@
     .team-name { color: #1E1B4B; }
     .team-bio { color: rgba(30,27,75,0.8); }
 
-    /* Hero — centred */
+    /* Hero , centred */
     .hero {
       align-items: center;
       justify-content: center;
@@ -1430,6 +1426,41 @@
       .mcall .mcall-quote{border:1.5px solid #1E1B4B;color:#1E1B4B;}
       .mcall a:active{transform:scale(.97);}
     }
+
+    /* ── inner pages, Dec 2026 ── */
+    .mcall a:focus-visible{outline:2px solid #9fd8d8;outline-offset:3px;}
+    .rv-one{max-width:1400px;margin:0 auto;padding:12px 24px 0;}
+    .rv-one-card{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;background:#1E1B4B;color:#fff;border-radius:22px;padding:44px 48px;}
+    .rv-one-g{width:52px;height:52px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;}
+    .rv-one-stars{color:#F5B83D;letter-spacing:3px;font-size:15px;margin-bottom:12px;}
+    .rv-one-q{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(20px,2.1vw,28px);line-height:1.35;margin-bottom:16px;}
+    .rv-one-by{font-size:14px;color:rgba(255,255,255,.75);}
+    .rv-one-by a{color:#9fd8d8;margin-left:10px;}
+    .rv-one-by a:hover{color:#fff;} .rv-one-by a:focus-visible{outline:2px solid #9fd8d8;outline-offset:3px;}
+    .area-links{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+    .area-links a{display:inline-block;padding:8px 14px;border-radius:999px;border:1.5px solid rgba(30,27,75,.15);font-size:13px;font-weight:500;color:#1E1B4B;text-decoration:none;transition:transform .2s cubic-bezier(.34,1.56,.64,1),border-color .2s;}
+    .area-links a:hover{border-color:#0D7A7A;transform:translateY(-1px);} .area-links a:active{transform:scale(.97);}
+    .area-links a:focus-visible{outline:2px solid #0D7A7A;outline-offset:2px;}
+    .area-links a[aria-current]{background:#0D7A7A;border-color:#0D7A7A;color:#fff;}
+    .footer-areas{font-size:13px;line-height:1.9;color:rgba(30,27,75,.55);margin-top:6px;}
+    .footer-areas a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(30,27,75,.15);}
+    .footer-areas a:hover{color:#0D7A7A;} .footer-areas a:focus-visible{outline:2px solid #0D7A7A;outline-offset:2px;}
+    @media (max-width:768px){.rv-one{padding:12px 12px 0;}.rv-one-card{grid-template-columns:1fr;padding:30px 24px;gap:16px;border-radius:18px;}}
+    /* ── review slider ── */
+    .testimonial-section .testimonial-google-rating{color:#1E1B4B;}
+    .testimonial-section .testimonial-google-label{color:rgba(30,27,75,.62);letter-spacing:0;text-transform:none;}
+    .rv-wrap{position:relative;}
+    .testimonial-grid.rv-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;background:none;padding-bottom:6px;scrollbar-width:none;}
+    .rv-track::-webkit-scrollbar{display:none;}
+    .rv-track:focus-visible{outline:2px solid #0D7A7A;outline-offset:4px;}
+    .rv-track .testimonial-card{flex:0 0 calc((100% - 24px)/3);scroll-snap-align:start;border-radius:18px;display:flex;flex-direction:column;}
+    .rv-track .testimonial-quote{flex:1;}
+    .rv-nav{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;}
+    .rv-btn{width:46px;height:46px;border-radius:12px;border:1.5px solid rgba(30,27,75,.18);background:#fff;color:#1E1B4B;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s cubic-bezier(.34,1.56,.64,1),border-color .2s;}
+    .rv-btn:hover{border-color:#0D7A7A;transform:translateY(-2px);} .rv-btn:active{transform:scale(.95);}
+    .rv-btn:focus-visible{outline:2px solid #0D7A7A;outline-offset:3px;}
+    @media (max-width:1024px){.rv-track .testimonial-card{flex-basis:calc((100% - 12px)/2);}}
+    @media (max-width:640px){.rv-track .testimonial-card{flex-basis:86%;}}
 
     /* ── LPS-style layout, Dec 2026 ── */
     .rp-hero{padding:136px 24px 0;max-width:1400px;margin:0 auto;}
@@ -1514,11 +1545,13 @@
   "email": "info@repairhvacs.com.au",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Sydney",
+    "streetAddress": "197-199 President Avenue",
+    "addressLocality": "Monterey",
+    "postalCode": "2217",
     "addressRegion": "NSW",
     "addressCountry": "AU"
   },
-  "areaServed": "Greater Sydney",
+  "areaServed": ["Monterey", "Kogarah", "Rockdale", "Brighton-le-Sands", "Ramsgate", "Sans Souci", "Hurstville", "Bexley", "Sutherland", "Miranda", "Caringbah", "Cronulla", "St George", "Sutherland Shire"],
   "openingHours": "Mo-Su 00:00-24:00",
   "priceRange": "$$"
 }
@@ -1617,7 +1650,7 @@
         return;
       }
 
-      // First visit — lock scroll and run animation
+      // First visit , lock scroll and run animation
       document.documentElement.style.overflow = 'hidden';
       document.body.style.overflow = 'hidden';
 
@@ -1707,16 +1740,16 @@
           <span class="sv-body"><span class="sv-title">Servicing</span><span class="sv-desc">Filters, coils and drains cleaned, and an honest report on what we find.</span><span class="sv-more">See servicing</span></span>
           <span class="sv-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
         </a>
-        <a class="sv-card" href="#contact" data-service="Commercial A/C Project">
-          <img src="img/work-5.webp" alt="" loading="lazy">
+        <a class="sv-card" href="/ducted-air-conditioning-sydney">
+          <img src="img/ducted-roof-unit.webp" alt="" loading="lazy">
           <span class="sv-shade"></span>
-          <span class="sv-body"><span class="sv-title">Homes and businesses</span><span class="sv-desc">From a single bedroom split to larger commercial systems.</span><span class="sv-more">Get a quote</span></span>
+          <span class="sv-body"><span class="sv-title">Ducted</span><span class="sv-desc">Whole home comfort with zones, designed and installed in the roof space.</span><span class="sv-more">See ducted</span></span>
           <span class="sv-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
         </a>
-        <a class="sv-card" href="#contact" data-service="Other">
-          <img src="img/work-6.webp" alt="" loading="lazy">
+        <a class="sv-card" href="/commercial-strata-air-conditioning">
+          <img src="img/commercial-condensers.webp" alt="" loading="lazy">
           <span class="sv-shade"></span>
-          <span class="sv-body"><span class="sv-title">Performance checks</span><span class="sv-desc">We find why a system is struggling and tell you what it will take to fix.</span><span class="sv-more">Ask us</span></span>
+          <span class="sv-body"><span class="sv-title">Commercial and strata</span><span class="sv-desc">Shops, offices, strata buildings and rentals, including rooftop systems.</span><span class="sv-more">See commercial</span></span>
           <span class="sv-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
         </a>
         <a class="sv-card sv-card--call" href="tel:+61466825476">
@@ -1928,19 +1961,31 @@
       <div class="auto-scroll-mask">
         <div class="auto-scroll-track" id="autoScrollTrack">
           <!-- original set -->
-          <div class="auto-scroll-item"><img src="img/work-1.webp" alt="Split system air conditioning installation Sydney" loading="lazy" style="object-position: 0% center;" /></div>
-          <div class="auto-scroll-item"><img src="img/work-2.webp" alt="Ducted AC unit repair Greater Sydney" loading="lazy" /></div>
-          <div class="auto-scroll-item"><img src="img/work-3.webp" alt="Air conditioner servicing and maintenance Sydney" loading="lazy" /></div>
-          <div class="auto-scroll-item"><img src="img/work-4.webp" alt="Commercial air conditioning installation Sydney" loading="lazy" /></div>
-          <div class="auto-scroll-item"><img src="img/work-5.webp" alt="Mitsubishi Electric split system installation Sydney" loading="lazy" /></div>
-          <div class="auto-scroll-item"><img src="img/work-6.webp" alt="Air conditioning installation and repairs Sydney" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/work-1.webp" alt="Split system installation by REPAIR HVAC SERVICES" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/tech-outdoor-unit.webp" alt="Jack working on an outdoor air conditioning unit" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/ducted-roof-unit.webp" alt="Ducted unit installed in a roof space" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/work-5.webp" alt="Mitsubishi Electric split system installation" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/commercial-condensers.webp" alt="Three commercial condensers installed side by side" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/split-indoor-head.webp" alt="Wall mounted split system indoor unit" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/work-2.webp" alt="Air conditioning job by REPAIR HVAC SERVICES" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/ducting-install.webp" alt="Ducting being installed through a roof space" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/rooftop-units.webp" alt="Rooftop air conditioning units" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/wiring-check.webp" alt="Checking the wiring on an outdoor unit" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/outdoor-condenser.webp" alt="Outdoor condenser after installation" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/work-6.webp" alt="Air conditioning installation by REPAIR HVAC SERVICES" loading="lazy" /></div>
           <!-- duplicate set for seamless loop -->
-          <div class="auto-scroll-item"><img src="img/work-1.webp" alt="Split system air conditioning installation Sydney" loading="lazy" style="object-position: 0% center;" /></div>
-          <div class="auto-scroll-item"><img src="img/work-2.webp" alt="Ducted AC unit repair Greater Sydney" loading="lazy" /></div>
-          <div class="auto-scroll-item"><img src="img/work-3.webp" alt="Air conditioner servicing and maintenance Sydney" loading="lazy" /></div>
-          <div class="auto-scroll-item"><img src="img/work-4.webp" alt="Commercial air conditioning installation Sydney" loading="lazy" /></div>
-          <div class="auto-scroll-item"><img src="img/work-5.webp" alt="Mitsubishi Electric split system installation Sydney" loading="lazy" /></div>
-          <div class="auto-scroll-item"><img src="img/work-6.webp" alt="Air conditioning installation and repairs Sydney" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/work-1.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/tech-outdoor-unit.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/ducted-roof-unit.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/work-5.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/commercial-condensers.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/split-indoor-head.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/work-2.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/ducting-install.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/rooftop-units.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/wiring-check.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/outdoor-condenser.webp" alt="" aria-hidden="true" loading="lazy" /></div>
+          <div class="auto-scroll-item"><img src="img/work-6.webp" alt="" aria-hidden="true" loading="lazy" /></div>
         </div>
       </div>
     </div>
@@ -1972,7 +2017,7 @@
     </script>
   </section>
 
-  <!-- ══════════════════════ FEATURE SPLIT — WHY US ══════════════════════ -->
+  <!-- ══════════════════════ FEATURE SPLIT , WHY US ══════════════════════ -->
   <section id="about" style="padding: 0;">
     <div class="feature-split">
       <div class="feature-image">
@@ -2040,26 +2085,67 @@
     <div class="testimonial-google-badge">
       <svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
       <span class="testimonial-google-stars">★★★★★</span>
-      <span class="testimonial-google-rating">4.9</span>
-      <span class="testimonial-google-label">Average Rating · Google Reviews</span>
+      <span class="testimonial-google-rating">5.0</span>
+      <span class="testimonial-google-label">from 13 Google reviews</span>
     </div>
 
-    <div class="testimonial-grid">
+    <div class="rv-wrap">
+    <div class="testimonial-grid rv-track" id="rvTrack" tabindex="0" aria-label="Google reviews, scroll sideways">
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
         <p class="testimonial-quote">"The guys came out last minute on Tuesday, had the quote through by Wednesday, and completed the rip-out and install by Saturday. Super efficient, clean, and professional. They left everything spotless and the aircon is working perfectly. Highly recommend."</p>
-        <div class="testimonial-author">Pat Lebreux, Local Guide</div>
+        <div class="testimonial-author">Pat Lebreux, Google review</div>
       </div>
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
         <p class="testimonial-quote">"Jack and his team provided exceptional service and dropped everything to fit us in over the weekend due to new tenants moving in. Couldn't be happier, installation was spot on, the boys cleaned up after themselves which is sometimes a rare thing. Top team very professional."</p>
-        <div class="testimonial-author">Rebecca Witt, Google reviewer</div>
+        <div class="testimonial-author">Rebecca Witt, Google review</div>
       </div>
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-quote">"I have recently had two air cons installed by these guys. They were extremely professional from start to finish. Very knowledgeable and helpful throughout the whole process. I can highly recommend Zac, Jack and their whole team — a pleasure to deal with and very competitive in pricing."</p>
-        <div class="testimonial-author">Tammy Rielly, Google reviewer</div>
+        <p class="testimonial-quote">"Zac and Jack grafted from dusk to dawn installing our ducted air conditioning system. They were professional throughout and explained what was happening, managed the job efficiently, and left everything clean. The system cools and warms consistently and I've had no issues with it. Would definitely recommend the lads."</p>
+        <div class="testimonial-author">Nate Condie, Google review</div>
       </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"We recently had 2 AC units moved and serviced. Zac and Jack were so helpful and the work they did was efficient and to an excellent standard. They are passionate and full of knowledge. Couldn't recommend them enough!"</p>
+        <div class="testimonial-author">Katie Griffiths, Google review</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"I have recently had two air cons installed by these guys. They were extremely professional from start to finish. They were very knowledgeable and helpful throughout the whole process. I can highly recommend Zac, Jack and their whole team. They were a pleasure to deal with and very competitive in pricing."</p>
+        <div class="testimonial-author">Tammy Rielly, Google review</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"I had Jack and Zac come out to service my ducted Aircon. They were on time, honest and straight up. Explained everything to me to get a better upstanding. Can't recommend enough!"</p>
+        <div class="testimonial-author">christian papas, Google review</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"Zac and Jack did an awesome job on repairing my aircon unit just in time for summer. The boys were super reliable and very well mannered and will be definitely calling them up if any issues arise in the future"</p>
+        <div class="testimonial-author">Jack Mahoney, Google review</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"Outstanding Service! We couldn't be happier with the service provided by this air conditioning company. From the initial consultation to the final installation, the entire team was professional, knowledgeable, and courteous. They arrived on time, explained everything clearly, and completed the work to an exceptionally high standard."</p>
+        <div class="testimonial-author">Deneille Hart, Google review</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"Great experience working with you! Clear communication and very helpful!"</p>
+        <div class="testimonial-author">Hannah Bennett, Google review</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"Great service, thanks so much Zac and Jack!"</p>
+        <div class="testimonial-author">Brooke Duncan, Google review</div>
+      </div>
+    </div>
+    <div class="rv-nav">
+      <button type="button" class="rv-btn" data-dir="-1" aria-label="Previous reviews"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+      <button type="button" class="rv-btn" data-dir="1" aria-label="Next reviews"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+    </div>
     </div>
 
     <!-- View all reviews CTA -->
@@ -2210,8 +2296,9 @@
             </div>
             <div>
               <div class="contact-info-label">Service Area</div>
-              <div class="contact-info-value">Greater Sydney &amp; Surrounding Suburbs</div>
-              <p class="service-suburbs" style="margin: 4px 0 0; font-size: 12px; line-height: 1.6; color: rgba(30,27,75,0.45);">Serving: Parramatta, Chatswood, Hornsby, Penrith, Liverpool, Campbelltown, Sutherland, Cronulla, Hurstville, Bankstown, Blacktown, Castle Hill, Ryde, Manly, North Sydney, Bondi, Randwick, Strathfield, Auburn, and surrounding suburbs.</p>
+              <div class="contact-info-value">St George, Sutherland Shire &amp; nearby</div>
+              <ul class="area-links" style="margin:10px 0 4px"><li><a href="/air-conditioning-monterey">Monterey</a></li><li><a href="/air-conditioning-kogarah">Kogarah</a></li><li><a href="/air-conditioning-rockdale">Rockdale</a></li><li><a href="/air-conditioning-hurstville">Hurstville</a></li><li><a href="/air-conditioning-sutherland">Sutherland</a></li><li><a href="/air-conditioning-cronulla">Cronulla</a></li></ul>
+              <p class="service-suburbs" style="margin: 4px 0 0; font-size: 12px; line-height: 1.6; color: rgba(30,27,75,0.45);">Based in Monterey. Working across St George, the Sutherland Shire and nearby suburbs, including Kogarah, Rockdale, Brighton-le-Sands, Hurstville, Sutherland, Miranda and Cronulla.</p>
             </div>
           </div>
           <div class="contact-info-item">
@@ -2257,8 +2344,10 @@
           <option>A/C Installation</option>
           <option>A/C Repair / Diagnostics</option>
           <option>Maintenance &amp; Servicing</option>
+          <option>Ducted Air Conditioning</option>
+          <option>Reverse Cycle Heating</option>
+          <option>Commercial / Strata / Real Estate</option>
           <option>Emergency Call-Out</option>
-          <option>Commercial A/C Project</option>
           <option>Other</option>
         </select>
         <textarea name="message" placeholder="Tell us about your project or issue…"></textarea>
@@ -2282,7 +2371,8 @@
       <!-- Col 1: Brand + socials -->
       <div class="footer-brand">
         <img src="BRAND_ASSETS/repair-logo-trim.png" alt="REPAIR HVAC Services" width="321" height="78" />
-        <p class="footer-tagline">A/C installation, repairs, and maintenance. Serving the Greater Sydney area with honest, quality work.</p>
+        <p class="footer-tagline">A/C installation, repairs and servicing. Based in Monterey, working across St George and the Sutherland Shire.</p>
+        <p class="footer-areas">Areas: <a href="/air-conditioning-monterey">Monterey</a> · <a href="/air-conditioning-kogarah">Kogarah</a> · <a href="/air-conditioning-rockdale">Rockdale</a> · <a href="/air-conditioning-hurstville">Hurstville</a> · <a href="/air-conditioning-sutherland">Sutherland</a> · <a href="/air-conditioning-cronulla">Cronulla</a></p>
         <div class="footer-socials">
           <a href="https://www.instagram.com/repairhvacs?igsh=MWMyYmE5NHUxOWYy" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
@@ -2297,12 +2387,12 @@
       <div>
         <div class="footer-col-title">Services</div>
         <ul class="footer-links">
-          <li><a href="/ac-installation-sydney">AC Installation Sydney</a></li>
-          <li><a href="/ac-repairs-sydney">AC Repairs</a></li>
-          <li><a href="/ac-servicing-sydney">AC Servicing</a></li>
-          <li><a href="#services">Emergency 24/7</a></li>
-          <li><a href="#services">Commercial HVAC</a></li>
-          <li><a href="#services">Indoor Air Quality</a></li>
+          <li><a href="/ac-installation-sydney">Installation</a></li>
+          <li><a href="/ac-repairs-sydney">Repairs</a></li>
+          <li><a href="/ac-servicing-sydney">Servicing</a></li>
+          <li><a href="/ducted-air-conditioning-sydney">Ducted A/C</a></li>
+          <li><a href="/reverse-cycle-heating-sydney">Reverse Cycle Heating</a></li>
+          <li><a href="/commercial-strata-air-conditioning">Commercial &amp; Strata</a></li>
         </ul>
       </div>
 
@@ -2325,7 +2415,7 @@
           <li><a href="tel:+61466825476">Zac: 0466 825 476</a></li>
           <li><a href="tel:+61449622010">Jack: 0449 622 010</a></li>
           <li><a href="mailto:info@repairhvacs.com.au">info@repairhvacs.com.au</a></li>
-          <li class="footer-note">Greater Sydney &amp; Surrounding Suburbs</li>
+          <li class="footer-note">St George, Sutherland Shire &amp; nearby</li>
           <li class="footer-note" style="margin-top:6px;">Available after hours &amp; weekends</li>
         </ul>
       </div>
@@ -2458,6 +2548,9 @@
   </div>
   <script>
     document.querySelectorAll('[data-service]').forEach(function(a){a.addEventListener('click',function(){var sel=document.querySelector('#contact select[name="service"]');if(!sel)return;var v=a.getAttribute('data-service');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===v){sel.selectedIndex=i;break;}}});});
+  </script>
+  <script>
+    (function(){var t=document.getElementById('rvTrack');if(!t)return;document.querySelectorAll('.rv-btn').forEach(function(b){b.addEventListener('click',function(){var c=t.querySelector('.testimonial-card');var w=c?c.getBoundingClientRect().width+12:300;t.scrollBy({left:w*Number(b.getAttribute('data-dir')),behavior:'smooth'});});});})();
   </script>
   <script src="/photo-upload.js"></script>
 </body>
