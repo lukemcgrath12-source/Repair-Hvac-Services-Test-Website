@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /repair-quotes
 Disallow: /thank-you
+Disallow: /social/
 
 User-agent: facebookexternalhit
 Disallow:
