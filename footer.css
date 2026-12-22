@@ -24,8 +24,17 @@ footer.sf a:active{opacity:.8;}
 .sf-bottom a:hover{color:#fff;}
 @media (max-width:1100px){.sf-top{grid-template-columns:1fr 1fr 1fr;}.sf-brand{grid-column:1/-1;}}
 @media (max-width:768px){
-  footer.sf{padding:52px 20px 0;}
-  .sf-top{grid-template-columns:1fr 1fr;gap:36px 20px;padding-bottom:40px;}
-  .sf-contact{grid-column:1/-1;}
-  .sf-bottom{flex-direction:column;gap:6px;padding:20px 0 100px;}
+  footer.sf{padding:40px 20px 0;}
+  .sf-top{grid-template-columns:1fr;gap:22px;padding-bottom:28px;}
+  .sf-brand{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+  .sf-brand p,.sf-brand .sf-pill{display:none;}
+  .sf-logo img{height:32px;}
+  .sf-social{margin-top:0;}
+  .sf-h{margin-bottom:10px;}
+  .sf-col ul{display:flex;flex-wrap:wrap;gap:8px 18px;}
+  .sf-col a{font-size:14px;}
+  .sf-contact span{min-width:0;margin-right:6px;}
+  .sf-addr{display:none;}
+  .sf-bottom{flex-direction:column;gap:4px;padding:16px 0 92px;}
+  .sf-bottom p{font-size:12px;}
 }
